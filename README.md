@@ -73,16 +73,6 @@ cd ai-text-to-image-pipeline
 Create a `.env` file:
 
 HF_TOKEN=your_huggingface_api_token
-
----
-
-## Example Outputs
-
-![Example 1](examples/image1.png)  
-![Example 2](examples/image2.png)  
-
-*(Place your generated images in the `examples/` folder.)*
-
 ---
 
 ## Learning Outcomes
